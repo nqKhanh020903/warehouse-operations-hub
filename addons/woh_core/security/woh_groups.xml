@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_woh" model="ir.module.category">
+        <field name="name">Warehouse Operations Hub</field>
+        <field name="sequence">100</field>
+    </record>
+
+    <record id="group_woh_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="module_category_woh"/>
+    </record>
+
+    <record id="group_woh_operator" model="res.groups">
+        <field name="name">Operator</field>
+        <field name="category_id" ref="module_category_woh"/>
+    </record>
+
+    <record id="group_woh_inventory_controller" model="res.groups">
+        <field name="name">Inventory Controller</field>
+        <field name="category_id" ref="module_category_woh"/>
+    </record>
+
+    <record id="group_woh_purchase_sales_officer" model="res.groups">
+        <field name="name">Purchase/Sales Officer</field>
+        <field name="category_id" ref="module_category_woh"/>
+    </record>
+
+    <record id="group_woh_system_administrator" model="res.groups">
+        <field name="name">System Administrator</field>
+        <field name="category_id" ref="module_category_woh"/>
+    </record>
+</odoo>
